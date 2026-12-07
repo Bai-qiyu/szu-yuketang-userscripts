@@ -1,4 +1,4 @@
-# 深大畅课课件下载与雨课堂讲稿导出
+# szu深圳大学畅课课件下载与雨课堂讲稿导出
 
 [![GitHub Stars](https://img.shields.io/github/stars/Bai-qiyu/szu-yuketang-userscripts?style=social)](https://github.com/Bai-qiyu/szu-yuketang-userscripts/stargazers)
 
